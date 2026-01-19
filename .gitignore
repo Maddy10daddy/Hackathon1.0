@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Data files
+data/physionet/*.edf
+data/processed/*.npy
+data/processed/*.pkl
+
+# Model checkpoints
+results/checkpoints/*.pth
+results/checkpoints/*.pt
+
+# Environment
+.env
+.env.local
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Weights & Biases
+wandb/
+
+# Results (keep structure, ignore large files)
+*.png
+*.jpg
+*.html
+results/plots/*
+!results/plots/.gitkeep
+
+# Logs
+*.log
+logs/

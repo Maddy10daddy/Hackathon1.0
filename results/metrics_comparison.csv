@@ -1,0 +1,8 @@
+Metric,Traditional,Dendritic,Improvement
+Test Accuracy (%),54.63,50.00,-8.5%
+F1-Score (%),43.07,33.33,-22.6%
+Precision (%),52.77,25.00,-52.6%
+Recall (%),54.63,50.00,-8.5%
+Inference Time (ms),2.40,2.36,+1.6%
+Parameters,"6,676","17,752",-165.9%
+Model Size (MB),0.03,0.07,-163.8%
